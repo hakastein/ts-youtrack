@@ -1,6 +1,6 @@
 {
   "name": "ts-youtrack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Idiomatic TypeScript SDK for the YouTrack REST API, ported from go-youtrack.",
   "type": "module",
   "license": "MIT",

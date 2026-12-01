@@ -12,7 +12,7 @@ Idiomatic TypeScript SDK for the YouTrack REST API, ported from [`go-youtrack`](
 ## Installation
 
 ```bash
-npm install github:hakastein/ts-youtrack#v0.1.0
+npm install github:hakastein/ts-youtrack#v0.1.1
 ```
 
 ## Quick Start
